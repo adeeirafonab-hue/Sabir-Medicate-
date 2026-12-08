@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Sabir Medicate</string>
+    <string name="app_tagline">Owner Pharmacy &amp; Multi-Store Suite</string>
+    <string name="hq_location">Challyan</string>
+    <string name="owner_name">Fayaz Ahmad Mir</string>
+    <string name="owner_role">Founder &amp; Proprietor, Sabir Medicate</string>
+    <string name="owner_bio">Experienced healthcare entrepreneur dedicated to providing authentic medicines, transparent counter billing, and reliable pharmacy services across all Sabir Medicate branches, overseeing Drug Licenses and GST credentials.</string>
+    <string name="developer_role">Lead App Architect &amp; Full-Stack Developer</string>
+    <string name="developer_bio">Independent software developer and creator of the Sabir Medicate Management System, specializing in modern mobile-first healthcare applications, offline-first business workflows, zero-cost cloud sync solutions, and AI-powered tools.</string>
+    <string name="all_stores_combined">All Stores Combined</string>
+    <string name="main_branch_default">Sabir Medicate — Main Branch (Challyan)</string>
+    <string name="nav_pos">POS</string>
+    <string name="nav_stock">Stock</string>
+    <string name="nav_udhaar">Udhaar</string>
+    <string name="nav_profit_ai">Profit &amp; AI</string>
+    <string name="nav_more">More</string>
+</resources>

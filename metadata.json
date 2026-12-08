@@ -1,0 +1,6 @@
+{
+  "name": "Sabir Medicate",
+  "description": "Offline-first Pharmacy & Multi-Store Management System with POS, Stock & Expiry Radar, Udhaar Khata, Profit Analytics, Gemini AI Assistant, and Free Gmail & Google Sheets Sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
